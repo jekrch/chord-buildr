@@ -41,7 +41,7 @@ Chord Buildr makes it easy for musicians and music enthusiasts to explore and sh
 
 ### Playback
 - **Audio**: Play a single chord or the whole progression, or step through chords with the play button in the header.
-- **Voices**: Choose from synth voices or sampled electric guitar, acoustic guitar, and harp.
+- **Voices**: Choose from synth voices or sampled piano, electric guitar, acoustic guitar, and harp.
 - **Sound Settings**: Adjust volume and EQ.
 
 ### Export
