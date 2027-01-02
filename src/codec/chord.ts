@@ -53,7 +53,7 @@ export function parseChordCode(chordCode: string): SelectedChord | undefined {
     const positionMatch = chordCode.match(/\.(\d+)$/)
 
     if (positionMatch?.[1]) {
-      chord.position = parseInt(positionMatch[1]) - 1;
+      chord.position = Math.max(parseInt(positionMatch[1]) - 1, 0);
       chordCode = chordCode.replace(/\.\d+$/, '')
     }
 

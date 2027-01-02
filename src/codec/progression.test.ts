@@ -56,3 +56,7 @@ it("progression code: url noise around a chord is ignored", () => {
   expect(parseProgressionCode("(1C)(1G#piano-3)").map((c) => c.selectedChord.noteLetter)).toEqual(["C", "G"])
   expect(parseProgressionCode("(1C)(1G&amp;s=x)")).toHaveLength(1)
 })
+
+it("progression code: a position below 1 is the first position", () => {
+  expect(parseProgressionCode("(1C.0)")[0]!.selectedChord.position).toBe(0)
+})
